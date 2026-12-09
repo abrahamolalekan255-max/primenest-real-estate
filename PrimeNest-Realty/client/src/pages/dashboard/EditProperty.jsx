@@ -16,7 +16,7 @@ const EditProperty = () => {
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
-    document.title = 'Edit Property | Prime Nest
+    document.title = 'Edit Property | Prime Nest Admin';
     propertyService
       .getPropertyById(id)
       .then((res) => {

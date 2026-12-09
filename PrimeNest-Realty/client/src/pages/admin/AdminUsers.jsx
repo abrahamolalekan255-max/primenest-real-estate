@@ -16,7 +16,7 @@ const AdminUsers = () => {
   const [processingId, setProcessingId] = useState(null);
 
   useEffect(() => {
-    document.title = 'Manage Users | Prime Nestin';
+    document.title = 'Manage Users | Prime Nest Admin';
     loadUsers();
   }, []);
 

@@ -15,7 +15,7 @@ const AdminReports = () => {
   const [processingId, setProcessingId] = useState(null);
 
   useEffect(() => {
-    document.title = 'Reported Properties | Prime Nestdmin';
+    document.title = 'Reported Properties | Prime Nest Admin';
     loadReports();
   }, []);
 

@@ -21,7 +21,7 @@ const Messages = () => {
   const threadEndRef = useRef(null);
 
   useEffect(() => {
-    document.title = 'Messages | Prime Nest
+    document.title = 'Messages | Prime Nest Admin';
     loadConversations();
   }, []);
 

@@ -18,7 +18,7 @@ const MyProperties = () => {
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
-    document.title = 'My Properties | Prime Nest
+    document.title = 'My Properties | Prime Nest Admin';
     loadProperties();
   }, []);
 

@@ -23,7 +23,7 @@ const Inquiries = () => {
   const [updatingId, setUpdatingId] = useState(null);
 
   useEffect(() => {
-    document.title = 'Inquiries | Prime Nest
+    document.title = 'Inquiries | Prime Nest Admin';
   }, []);
 
   useEffect(() => {

@@ -20,7 +20,7 @@ const About = () => {
           <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-gold-500 text-navy-900">
             <Building2 size={26} />
           </span>
-          <h1 className="mt-5 text-3xl font-bold sm:text-4xl">About Prime Nest
+          < h1 className="mt-5 text-3xl font-bold sm:text-4xl">About Prime Nest</h1>
           <p className="mx-auto mt-4 max-w-2xl text-navy-200">
             We are on a mission to make property discovery simple, transparent, and accessible to everyone across
             Nigeria.

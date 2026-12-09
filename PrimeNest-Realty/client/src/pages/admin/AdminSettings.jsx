@@ -19,7 +19,7 @@ const AdminSettings = () => {
   } = useForm();
 
   useEffect(() => {
-    document.title = 'Admin Settings | Prime Nest
+    document.title = 'Admin Settings | Prime Nest Admin';
   }, []);
 
   const onSubmit = async (data) => {

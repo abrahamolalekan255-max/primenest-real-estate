@@ -19,7 +19,7 @@ const DashboardOverview = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    document.title = 'Dashboard | Prime Nest
+    document.title = 'Dashboard | Prime Nest Admin';
     Promise.all([
       propertyService.getMyProperties(),
       favoriteService.getFavorites(),

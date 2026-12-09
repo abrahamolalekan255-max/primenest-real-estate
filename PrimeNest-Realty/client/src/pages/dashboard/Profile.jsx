@@ -17,7 +17,7 @@ const Profile = () => {
   const fileInputRef = useRef(null);
 
   useEffect(() => {
-    document.title = 'My Profile | Prime Nest
+    document.title = 'My Profile | Prime Nest   Admin';
   }, []);
 
   const {

@@ -19,7 +19,7 @@ const AdminPendingListings = () => {
   const [rejectReason, setRejectReason] = useState('');
 
   useEffect(() => {
-    document.title = 'Pending Listings | Prime Nestin';
+    document.title = 'Pending Listings | Prime Nest Admin';
     loadPending();
   }, []);
 

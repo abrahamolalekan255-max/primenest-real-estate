@@ -21,7 +21,7 @@ const Register = () => {
   } = useForm();
 
   useEffect(() => {
-    document.title = 'Register | Prime Nest
+    document.title = 'Register | Prime Nest';
   }, []);
 
   useEffect(() => {

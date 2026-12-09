@@ -10,7 +10,7 @@ const CreateProperty = () => {
   const [submitting, setSubmitting] = useState(false);
 
   useEffect(() => {
-    document.title = 'Add Property | Prime Nest
+    document.title = 'Add Property | Prime Nest Admin';
   }, []);
 
   const handleSubmit = async (formData, { hasImages }) => {

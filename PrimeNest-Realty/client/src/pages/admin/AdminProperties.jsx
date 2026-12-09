@@ -28,7 +28,7 @@ const AdminProperties = () => {
   const [processing, setProcessing] = useState(false);
 
   useEffect(() => {
-    document.title = 'Manage Properties | Prime Nestdmin';
+    document.title = 'Manage Properties | Prime Nest Admin';
   }, []);
 
   useEffect(() => {
