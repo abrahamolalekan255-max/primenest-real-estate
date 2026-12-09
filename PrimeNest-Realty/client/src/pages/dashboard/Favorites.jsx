@@ -9,7 +9,7 @@ const Favorites = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    document.title = 'Saved Properties | Prime Nest
+    document.title = 'Saved Properties | Prime Nest';
     favoriteService
       .getFavorites()
       .then((res) => setProperties(res.data))
