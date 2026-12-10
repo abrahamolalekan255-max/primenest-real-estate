@@ -120,10 +120,10 @@ const Navbar = () => {
             </div>
           ) : (
             <div className="flex items-center gap-2">
-              <Link to="/login" className="btn-ghost">
+              <Link to="/login" onClick={() => setMobileOpen(false)} className="btn-ghost">
                 Login
               </Link>
-              <Link to="/register" className="btn-primary">
+              <Link to="/register" onClick={() => setMobileOpen(false)} className="btn-primary">
                 Register
               </Link>
             </div>
