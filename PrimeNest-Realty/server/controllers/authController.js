@@ -116,7 +116,7 @@ const forgotPassword = asyncHandler(async (req, res) => {
     const resetUrl = `${process.env.CLIENT_URL}/reset-password?token=${rawToken}`;
     sendEmail({
       to: user.email,
-      subject: 'Reset your Prime Nest,
+      subject: 'Reset your Prime Nest',
       html: passwordResetEmailTemplate({ name: user.fullName, resetUrl }),
     }).catch((error) => {
       console.error(`Failed to send password reset email to ${user.email}: ${error.message}`);
